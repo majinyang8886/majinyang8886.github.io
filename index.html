@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mjy · 个人主页</title>
+<meta name="description" content="mjy 的个人主页">
+<style>
+  :root{
+    --bg:#f7f8fa;
+    --card:#ffffff;
+    --text:#1b1f24;
+    --muted:#6b7280;
+    --line:#e6e8ec;
+    --accent:#2563eb;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e1116;
+      --card:#161b22;
+      --text:#e6edf3;
+      --muted:#8b949e;
+      --line:#232a33;
+      --accent:#58a6ff;
+    }
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+  }
+  main{
+    flex:1;
+    width:100%;
+    max-width:760px;
+    margin:0 auto;
+    padding:80px 24px 40px;
+  }
+  header{margin-bottom:48px;}
+  .avatar{
+    width:64px;height:64px;border-radius:50%;
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    display:flex;align-items:center;justify-content:center;
+    color:#fff;font-size:24px;font-weight:600;letter-spacing:.5px;
+    margin-bottom:24px;
+  }
+  h1{
+    font-size:32px;
+    font-weight:650;
+    letter-spacing:-.5px;
+    margin:0 0 12px;
+  }
+  .tagline{
+    color:var(--muted);
+    font-size:16px;
+    margin:0;
+  }
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:16px;
+    margin-top:8px;
+  }
+  .card{
+    display:block;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:22px;
+    text-decoration:none;
+    color:inherit;
+    transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+  .card:hover{
+    transform:translateY(-2px);
+    border-color:var(--accent);
+    box-shadow:0 8px 24px rgba(0,0,0,.06);
+  }
+  .card h2{
+    font-size:15px;
+    font-weight:600;
+    margin:0 0 6px;
+  }
+  .card p{
+    font-size:13.5px;
+    color:var(--muted);
+    margin:0;
+  }
+  footer{
+    max-width:760px;
+    width:100%;
+    margin:0 auto;
+    padding:32px 24px 48px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:13px;
+  }
+  footer a{color:var(--accent);text-decoration:none;}
+  footer a:hover{text-decoration:underline;}
+  @media (max-width:520px){
+    main{padding:56px 20px 32px;}
+    h1{font-size:26px;}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="avatar">mjy</div>
+    <h1>mjy</h1>
+    <p class="tagline">个人主页 · mjy.wwxx.uk</p>
+  </header>
+
+  <section class="grid">
+    <a class="card" href="https://github.com/majinyang8886" target="_blank" rel="noopener">
+      <h2>GitHub</h2>
+      <p>代码与项目都在这里</p>
+    </a>
+    <div class="card">
+      <h2>关于</h2>
+      <p>这一页先用来说明情况，内容随你改</p>
+    </div>
+    <div class="card">
+      <h2>联系</h2>
+      <p>可以在 GitHub 上给我留言</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="y">2026</span> mjy · 由 GitHub Pages 托管 · 域名来自 <a href="https://dns.wwxx.uk/" target="_blank" rel="noopener">WWXX</a></p>
+</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
