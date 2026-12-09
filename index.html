@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>mjy · 个人主页</title>
-<meta name="description" content="mjy 的个人主页">
+<title>mjy · 常用网站</title>
+<meta name="description" content="mjy 的常用网站导航">
 <style>
   :root{
     --bg:#f7f8fa;
@@ -39,65 +39,74 @@
   main{
     flex:1;
     width:100%;
-    max-width:760px;
+    max-width:820px;
     margin:0 auto;
-    padding:80px 24px 40px;
+    padding:72px 24px 40px;
   }
-  header{margin-bottom:48px;}
+  header{margin-bottom:44px;}
   .avatar{
     width:64px;height:64px;border-radius:50%;
     background:linear-gradient(135deg,#2563eb,#7c3aed);
     display:flex;align-items:center;justify-content:center;
     color:#fff;font-size:24px;font-weight:600;letter-spacing:.5px;
-    margin-bottom:24px;
+    margin-bottom:22px;
   }
   h1{
-    font-size:32px;
+    font-size:30px;
     font-weight:650;
     letter-spacing:-.5px;
-    margin:0 0 12px;
+    margin:0 0 10px;
   }
   .tagline{
     color:var(--muted);
-    font-size:16px;
+    font-size:15px;
     margin:0;
   }
-  .grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:16px;
-    margin-top:8px;
+  .group{margin-bottom:36px;}
+  .group h2{
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:.08em;
+    color:var(--muted);
+    text-transform:uppercase;
+    margin:0 0 14px;
   }
-  .card{
-    display:block;
+  .links{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+    gap:12px;
+  }
+  .tile{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:13px 15px;
     background:var(--card);
     border:1px solid var(--line);
-    border-radius:14px;
-    padding:22px;
+    border-radius:13px;
     text-decoration:none;
     color:inherit;
     transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
   }
-  .card:hover{
+  .tile:hover{
     transform:translateY(-2px);
     border-color:var(--accent);
     box-shadow:0 8px 24px rgba(0,0,0,.06);
   }
-  .card h2{
-    font-size:15px;
-    font-weight:600;
-    margin:0 0 6px;
+  .icon{
+    width:34px;height:34px;flex:none;
+    border-radius:10px;
+    display:flex;align-items:center;justify-content:center;
+    color:#fff;font-size:13px;font-weight:600;letter-spacing:-.2px;
   }
-  .card p{
-    font-size:13.5px;
-    color:var(--muted);
-    margin:0;
-  }
+  .icon.one{font-size:15px;}
+  .tile .name{font-size:14.5px;font-weight:550;line-height:1.35;}
+  .tile .host{font-size:11.5px;color:var(--muted);line-height:1.35;}
   footer{
-    max-width:760px;
+    max-width:820px;
     width:100%;
     margin:0 auto;
-    padding:32px 24px 48px;
+    padding:28px 24px 48px;
     border-top:1px solid var(--line);
     color:var(--muted);
     font-size:13px;
@@ -105,8 +114,10 @@
   footer a{color:var(--accent);text-decoration:none;}
   footer a:hover{text-decoration:underline;}
   @media (max-width:520px){
-    main{padding:56px 20px 32px;}
-    h1{font-size:26px;}
+    main{padding:52px 20px 32px;}
+    h1{font-size:25px;}
+    header{margin-bottom:34px;}
+    .links{grid-template-columns:1fr;}
   }
 </style>
 </head>
@@ -115,21 +126,60 @@
   <header>
     <div class="avatar">mjy</div>
     <h1>mjy</h1>
-    <p class="tagline">个人主页 · mjy.wwxx.uk</p>
+    <p class="tagline">常用网站导航 · mjy.wwxx.uk</p>
   </header>
 
-  <section class="grid">
-    <a class="card" href="https://github.com/majinyang8886" target="_blank" rel="noopener">
-      <h2>GitHub</h2>
-      <p>代码与项目都在这里</p>
-    </a>
-    <div class="card">
-      <h2>关于</h2>
-      <p>这一页先用来说明情况，内容随你改</p>
+  <section class="group">
+    <h2>影音</h2>
+    <div class="links">
+      <a class="tile" href="https://www.bilibili.com" target="_blank" rel="noopener">
+        <div class="icon one" style="background:#fb7299">B</div>
+        <div><div class="name">哔哩哔哩</div><div class="host">bilibili.com</div></div>
+      </a>
+      <a class="tile" href="https://www.youtube.com" target="_blank" rel="noopener">
+        <div class="icon" style="background:#ff0033">YT</div>
+        <div><div class="name">YouTube</div><div class="host">youtube.com</div></div>
+      </a>
+      <a class="tile" href="https://www.netflix.com" target="_blank" rel="noopener">
+        <div class="icon one" style="background:#e50914">N</div>
+        <div><div class="name">Netflix</div><div class="host">netflix.com</div></div>
+      </a>
     </div>
-    <div class="card">
-      <h2>联系</h2>
-      <p>可以在 GitHub 上给我留言</p>
+  </section>
+
+  <section class="group">
+    <h2>工具</h2>
+    <div class="links">
+      <a class="tile" href="https://github.com" target="_blank" rel="noopener">
+        <div class="icon" style="background:#24292f">GH</div>
+        <div><div class="name">GitHub</div><div class="host">github.com</div></div>
+      </a>
+      <a class="tile" href="https://dash.cloudflare.com" target="_blank" rel="noopener">
+        <div class="icon" style="background:#f38020">CF</div>
+        <div><div class="name">Cloudflare</div><div class="host">dash.cloudflare.com</div></div>
+      </a>
+      <a class="tile" href="https://login.tailscale.com/admin/machines" target="_blank" rel="noopener">
+        <div class="icon" style="background:#1f2937">TS</div>
+        <div><div class="name">Tailscale</div><div class="host">login.tailscale.com</div></div>
+      </a>
+      <a class="tile" href="https://archive.org" target="_blank" rel="noopener">
+        <div class="icon" style="background:#4b5563">IA</div>
+        <div><div class="name">Internet Archive</div><div class="host">archive.org</div></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="group">
+    <h2>其他</h2>
+    <div class="links">
+      <a class="tile" href="https://www.doubao.com" target="_blank" rel="noopener">
+        <div class="icon one" style="background:#3b6ef6">豆</div>
+        <div><div class="name">豆包</div><div class="host">doubao.com</div></div>
+      </a>
+      <a class="tile" href="https://dns.wwxx.uk" target="_blank" rel="noopener">
+        <div class="icon one" style="background:#6b7280">W</div>
+        <div><div class="name">WWXX 域名</div><div class="host">dns.wwxx.uk</div></div>
+      </a>
     </div>
   </section>
 </main>
