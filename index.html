@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>mjy · 常用网站</title>
-<meta name="description" content="mjy 的常用网站导航">
+<title>客 · 常用网站</title>
+<meta name="description" content="客的常用网站导航">
 <style>
   :root{
     --bg:#f7f8fa;
@@ -45,12 +45,12 @@
   }
   header{margin-bottom:44px;}
   .avatar{
-    width:64px;height:64px;border-radius:50%;
-    background:linear-gradient(135deg,#2563eb,#7c3aed);
-    display:flex;align-items:center;justify-content:center;
-    color:#fff;font-size:24px;font-weight:600;letter-spacing:.5px;
+    width:84px;height:84px;border-radius:50%;
+    overflow:hidden;background:#000;
+    border:1px solid var(--line);
     margin-bottom:22px;
   }
+  .avatar img{width:100%;height:100%;object-fit:cover;display:block;}
   h1{
     font-size:30px;
     font-weight:650;
@@ -124,9 +124,9 @@
 <body>
 <main>
   <header>
-    <div class="avatar">mjy</div>
-    <h1>mjy</h1>
-    <p class="tagline">常用网站导航 · mjy.wwxx.uk</p>
+    <div class="avatar"><img src="data:image/jpeg;base64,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" alt="客"></div>
+    <h1>客</h1>
+    <p class="tagline">常用网站导航</p>
   </header>
 
   <section class="group">
@@ -189,7 +189,7 @@
 </main>
 
 <footer>
-  <p>© <span id="y">2026</span> mjy · 由 GitHub Pages 托管 · 域名来自 <a href="https://dns.wwxx.uk/" target="_blank" rel="noopener">WWXX</a></p>
+  <p>© <span id="y">2026</span> 客 · 由 GitHub Pages 托管 · 域名来自 <a href="https://dns.wwxx.uk/" target="_blank" rel="noopener">WWXX</a></p>
 </footer>
 
 <script>
